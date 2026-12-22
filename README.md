@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Vimal
 
-<!--
-**vimalavk025/vimalavk025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring mechatronics engineer exploring mechanical systems, smart electronics, and C programming. I enjoy learning by building.
 
-Here are some ideas to get you started:
+## Areas of interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mechanical systems and modeling • Electronics • C programming
+
+## Featured work
+
+Mechatronics-Skill is a collection of my learning files in electronics, mechanics, and C programming.
+
+https://github.com/vimalavk025/Mechatronics-Skill
